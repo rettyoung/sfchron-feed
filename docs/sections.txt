@@ -1,16 +1,15 @@
 Source used: google_news
-Kept: 35   Blocked: 8
+Kept: 33   Blocked: 7
 
 Kept, by section:
-    35  (unknown)
+    33  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+     7  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Warriors, after another slow start, fall in Portland; players, Kerr say problems can be rectified
+  [sports headline] Warriors, after another slow start, fall in Portland; players, Steve Kerr say problems can be rectified
   [sports headline] 49ers’ Mac Jones wouldn’t have minded a trade. A trade-off? He gets to start vs. Seattle
-  [sports headline] 49ers-Seahawks roundtable: How much will who’s under center matter?
   [sports headline] 49ers QB Brock Purdy ruled out vs. Seahawks on Sunday; Mac Jones back in familiar role
   [sports headline] Why even Trent Williams envies the high point of new 49ers starter Vederian Lowe’s career
   [sports headline] QB Brock Purdy doesn’t practice again for 49ers, second straight since Sunday win in Mexico
