@@ -1,11 +1,11 @@
 Source used: google_news
-Kept: 32   Blocked: 7
+Kept: 31   Blocked: 6
 
 Kept, by section:
-    32  (unknown)
+    31  (unknown)
 
 Blocked, by reason:
-     7  sports headline
+     6  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] Listen to Mom, not to Twitter: How Yaxel Lendeborg is trying to tune out the noise, find Warriors role
@@ -14,4 +14,3 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers’ Mac Jones wouldn’t have minded a trade. A trade-off? He gets to start vs. Seattle
   [sports headline] 49ers-Seahawks roundtable: How much will who’s under center matter?
   [sports headline] 49ers QB Brock Purdy ruled out vs. Seahawks on Sunday; Mac Jones back in familiar role
-  [sports headline] Why even Trent Williams envies the high point of new 49ers starter Vederian Lowe’s career
