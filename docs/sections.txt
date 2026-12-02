@@ -1,16 +1,15 @@
 Source used: google_news
-Kept: 33   Blocked: 6
+Kept: 37   Blocked: 5
 
 Kept, by section:
-    33  (unknown)
+    37  (unknown)
 
 Blocked, by reason:
-     6  sports headline
+     5  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] 49ers’ game review: Mike Evans vs. Josh Jobe? Mike Macdonald was wrong again
-  [sports headline] 49ers’ latest win yet another confidence builder for NFC leaders
-  [sports headline] Explaining 49ers’ postgame rumble with trash-talking Seahawks, plus Deebo Samuel injury updates
+  [sports headline] Surgeons say Brock Purdy’s ankle might be fine, but Giants’ infamous turf could keep 49ers QB out
+  [sports headline] Baseball lockout basics: Why MLB’s owners will shut down the game on Tuesday
+  [sports headline] 49ers game review: Mike Evans vs. Josh Jobe? Mike Macdonald was wrong again
+  [sports headline] Warriors’ final play strays from plan, but Gui Santos hits winner against Clippers
   [sports headline] Listen to Mom, not to Twitter: How Yaxel Lendeborg is trying to tune out the noise, find Warriors role
-  [sports headline] Why Draymond Green suggested he come off the Warriors’ bench, and why Steve Kerr said no
-  [sports headline] Warriors, after another slow start, fall in Portland; players, Steve Kerr say problems can be rectified
