@@ -1,15 +1,15 @@
 Source used: google_news
-Kept: 37   Blocked: 5
+Kept: 44   Blocked: 5
 
 Kept, by section:
-    37  (unknown)
+    44  (unknown)
 
 Blocked, by reason:
      5  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Warriors’ Yaxel Lendeborg named Western Conference Rookie of the Month
   [sports headline] Surgeons say Brock Purdy’s ankle might be fine, but Giants’ infamous turf could keep 49ers QB out
-  [sports headline] Baseball lockout basics: Why MLB’s owners will shut down the game on Tuesday
-  [sports headline] 49ers game review: Mike Evans vs. Josh Jobe? Mike Macdonald was wrong again
+  [sports headline] Kenley Jansen sounds ready to give Giants what they’ve needed in the ninth inning
+  [sports headline] How did Yaxel Lendeborg know to pass for Warriors’ game-winner? Before growth spurt, he was a point guard
   [sports headline] Warriors’ final play strays from plan, but Gui Santos hits winner against Clippers
-  [sports headline] Listen to Mom, not to Twitter: How Yaxel Lendeborg is trying to tune out the noise, find Warriors role
