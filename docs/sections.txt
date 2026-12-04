@@ -1,16 +1,15 @@
 Source used: google_news
-Kept: 40   Blocked: 5
+Kept: 37   Blocked: 5
 
 Kept, by section:
-    40  (unknown)
+    37  (unknown)
 
 Blocked, by reason:
-     4  sports headline
-     1  national headline
+     5  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Taylor Swift opens up to Julia Roberts about fame, creative control and the 49ers
-  [national headline] Trump Accounts have billions waiting. Millions of parents still haven’t claimed them
+  [sports headline] Giants respond to 49ers’ Kyle Juszczyk breaking NFL trash-talk bro code: ‘You just a sucka’
+  [sports headline] Steph Curry meets Pebble Beach in video promoting golf’s 2027 U.S. Open
   [sports headline] Giants trade Carson Seymour to Blue Jays for left-handed reliever
   [sports headline] Surgeons say Brock Purdy’s ankle might be fine, but Giants’ infamous turf could keep 49ers QB out
   [sports headline] Kenley Jansen sounds ready to give Giants what they’ve needed in the ninth inning
