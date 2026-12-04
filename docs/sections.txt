@@ -1,15 +1,16 @@
 Source used: google_news
-Kept: 38   Blocked: 4
+Kept: 40   Blocked: 5
 
 Kept, by section:
-    38  (unknown)
+    40  (unknown)
 
 Blocked, by reason:
-     3  sports headline
+     4  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Taylor Swift opens up to Julia Roberts about fame, creative control and the 49ers
+  [national headline] Trump Accounts have billions waiting. Millions of parents still haven’t claimed them
   [sports headline] Giants trade Carson Seymour to Blue Jays for left-handed reliever
   [sports headline] Surgeons say Brock Purdy’s ankle might be fine, but Giants’ infamous turf could keep 49ers QB out
   [sports headline] Kenley Jansen sounds ready to give Giants what they’ve needed in the ninth inning
-  [national headline] I’m the doctor who first identified AIDS. Here’s how Trump blocked the path to ending the epidemic
