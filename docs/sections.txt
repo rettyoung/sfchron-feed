@@ -1,15 +1,15 @@
 Source used: google_news
-Kept: 44   Blocked: 5
+Kept: 38   Blocked: 4
 
 Kept, by section:
-    44  (unknown)
+    38  (unknown)
 
 Blocked, by reason:
-     5  sports headline
+     3  sports headline
+     1  national headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Warriors’ Yaxel Lendeborg named Western Conference Rookie of the Month
+  [sports headline] Giants trade Carson Seymour to Blue Jays for left-handed reliever
   [sports headline] Surgeons say Brock Purdy’s ankle might be fine, but Giants’ infamous turf could keep 49ers QB out
   [sports headline] Kenley Jansen sounds ready to give Giants what they’ve needed in the ninth inning
-  [sports headline] How did Yaxel Lendeborg know to pass for Warriors’ game-winner? Before growth spurt, he was a point guard
-  [sports headline] Warriors’ final play strays from plan, but Gui Santos hits winner against Clippers
+  [national headline] I’m the doctor who first identified AIDS. Here’s how Trump blocked the path to ending the epidemic
