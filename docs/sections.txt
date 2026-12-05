@@ -1,13 +1,14 @@
 Source used: google_news
-Kept: 34   Blocked: 3
+Kept: 29   Blocked: 4
 
 Kept, by section:
-    34  (unknown)
+    29  (unknown)
 
 Blocked, by reason:
-     3  sports headline
+     4  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Steph Curry’s scrimmage leaves Warriors optimistic about return from injury
   [sports headline] Pedro Pascal was totally high during Bad Bunny’s Super Bowl show at Levi’s Stadium
-  [sports headline] From dogs to dunks, Warriors’ Brandon Williams is loving the Bay: ‘It’s a great market’
   [sports headline] Giants respond to 49ers’ Kyle Juszczyk breaking NFL trash-talk bro code: ‘You just a sucka’
+  [sports headline] As Brock Purdy returns to practice, 49ers disclose Mac Jones has an ankle injury, too
