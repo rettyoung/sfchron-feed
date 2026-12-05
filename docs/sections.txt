@@ -1,15 +1,13 @@
 Source used: google_news
-Kept: 37   Blocked: 5
+Kept: 34   Blocked: 3
 
 Kept, by section:
-    37  (unknown)
+    34  (unknown)
 
 Blocked, by reason:
-     5  sports headline
+     3  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Pedro Pascal was totally high during Bad Bunny’s Super Bowl show at Levi’s Stadium
+  [sports headline] From dogs to dunks, Warriors’ Brandon Williams is loving the Bay: ‘It’s a great market’
   [sports headline] Giants respond to 49ers’ Kyle Juszczyk breaking NFL trash-talk bro code: ‘You just a sucka’
-  [sports headline] Steph Curry meets Pebble Beach in video promoting golf’s 2027 U.S. Open
-  [sports headline] Giants trade Carson Seymour to Blue Jays for left-handed reliever
-  [sports headline] Surgeons say Brock Purdy’s ankle might be fine, but Giants’ infamous turf could keep 49ers QB out
-  [sports headline] Kenley Jansen sounds ready to give Giants what they’ve needed in the ninth inning
