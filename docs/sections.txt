@@ -1,17 +1,15 @@
 Source used: google_news
-Kept: 35   Blocked: 7
+Kept: 25   Blocked: 5
 
 Kept, by section:
-    35  (unknown)
+    25  (unknown)
 
 Blocked, by reason:
-     7  sports headline
+     5  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] 49ers’ Kyle Juszczyk will be warmly greeted by Giants’ John Harbaugh. But what about Harbaugh’s players?
-  [sports headline] Giants made ripple in free agent waters while rivals made waves
   [sports headline] 49ers clear Brock Purdy to start against Giants: ‘Got to be smart with my body’
   [sports headline] Pedro Pascal was totally high during Bad Bunny’s Super Bowl show at Levi’s Stadium
   [sports headline] How DeForest Buckner ‘set the standard’ for 49ers’ D-line, from dinners to training to fishing
   [sports headline] Giants respond to 49ers’ Kyle Juszczyk breaking NFL trash-talk bro code: ‘You just a sucka’
-  [sports headline] As Brock Purdy returns to practice, 49ers disclose Mac Jones has an ankle injury, too
