@@ -1,15 +1,15 @@
 Source used: google_news
-Kept: 25   Blocked: 5
+Kept: 23   Blocked: 5
 
 Kept, by section:
-    25  (unknown)
+    23  (unknown)
 
 Blocked, by reason:
      5  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] 49ers blast Giants behind Brock Purdy’s 4 TD passes to improve to 11-1
   [sports headline] 49ers QB Brock Purdy will start against Giants after flying to New Jersey
   [sports headline] 49ers’ Kyle Juszczyk will be warmly greeted by Giants’ John Harbaugh. But what about Harbaugh’s players?
   [sports headline] 49ers clear Brock Purdy to start against Giants: ‘Got to be smart with my body’
   [sports headline] Pedro Pascal was totally high during Bad Bunny’s Super Bowl show at Levi’s Stadium
-  [sports headline] Giants respond to 49ers’ Kyle Juszczyk breaking NFL trash-talk bro code: ‘You just a sucka’
