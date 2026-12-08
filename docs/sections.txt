@@ -1,16 +1,15 @@
 Source used: google_news
-Kept: 25   Blocked: 15
+Kept: 27   Blocked: 12
 
 Kept, by section:
-    25  (unknown)
+    27  (unknown)
 
 Blocked, by reason:
-    15  sports headline
+    12  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Steph Curry returns with 47 points as Warriors edge Pelicans
-  [sports headline] Dusty Baker, Bruce Bochy share memories, hope HOF door opens for Giants’ Posey, Sabean
   [sports headline] Kyle Shanahan mulls 49ers practice facility move to S.F.; Purdys’ baby gets a name
+  [sports headline] ‘A national treasure’: Steph Curry returns with 47 points as Warriors edge Pelicans
   [sports headline] S.F. pitches 49ers practice facility along with thousands of homes in massive mixed-use vision
   [sports headline] Broadway’s next star? Ayesha Curry
   [sports headline] Finding Dele: Inside Warriors center Charles Bassey’s quest to reunite with Nigerian coach who found him
@@ -21,5 +20,3 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers blast Giants behind Brock Purdy’s 4 TD passes to improve to 11-1
   [sports headline] 49ers QB Brock Purdy will start against Giants after flying to New Jersey
   [sports headline] Warriors’ Steph Curry hopes to play Monday, outlines ‘faith’ in Golden State’s front office
-  [sports headline] Warriors’ Jimmy Butler trolls teammates, posts AI edits: ‘He’s bored’
-  [sports headline] 49ers’ Kyle Juszczyk will be warmly greeted by Giants’ John Harbaugh. But what about Harbaugh’s players?
