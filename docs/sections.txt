@@ -1,18 +1,21 @@
 Source used: google_news
-Kept: 27   Blocked: 8
+Kept: 23   Blocked: 11
 
 Kept, by section:
-    27  (unknown)
+    23  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+    11  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] S.F. pitches 49ers practice facility along with thousands of homes in massive mixed-use vision
+  [sports headline] Finding Dele: Inside Warriors center Charles Bassey’s quest to reunite with Nigerian coach who found him
+  [sports headline] Fights with 49ers defined Santa Clara mayor’s tenure. She has a warning for other cities
   [sports headline] Paint Cooperstown orange and black, Giants managers Bruce Bochy and Dusty Baker belonged all along
+  [sports headline] Brock Purdy’s latest Disney-worthy chapter: Baby No. 2, then 4 TDs in 49ers win
   [sports headline] 49ers wide receiver Keenan Allen shows he has plenty to offer offense
   [sports headline] 49ers blast Giants behind Brock Purdy’s 4 TD passes to improve to 11-1
   [sports headline] 49ers QB Brock Purdy will start against Giants after flying to New Jersey
   [sports headline] Warriors’ Steph Curry hopes to play Monday, outlines ‘faith’ in Golden State’s front office
+  [sports headline] Warriors’ Jimmy Butler trolls teammates, posts AI edits: ‘He’s bored’
   [sports headline] 49ers’ Kyle Juszczyk will be warmly greeted by Giants’ John Harbaugh. But what about Harbaugh’s players?
-  [sports headline] 49ers clear Brock Purdy to start against Giants: ‘Got to be smart with my body’
-  [sports headline] Pedro Pascal was totally high during Bad Bunny’s Super Bowl show at Levi’s Stadium
