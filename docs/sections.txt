@@ -1,8 +1,8 @@
 Source used: google_news
-Kept: 23   Blocked: 12
+Kept: 28   Blocked: 12
 
 Kept, by section:
-    23  (unknown)
+    28  (unknown)
 
 Blocked, by reason:
     11  sports headline
@@ -10,14 +10,14 @@ Blocked, by reason:
 
 Blocked headlines (check for false positives):
   [national headline] Trump lashes out at Kennedy family as honors move to sports arena: ‘They have no clue’
+  [sports headline] 49ers game review: Inside the technique, talent that makes Trent Williams an elite tackle at 38
+  [sports headline] Stephen Curry’s Sundance-winning documentary about MLK’s speechwriter comes to Netflix
   [sports headline] Dusty Baker, Bruce Bochy share memories, hope HOF door opens for Giants’ Posey, Sabean
   [sports headline] Kyle Shanahan mulls 49ers practice facility move to S.F.; Purdys’ baby gets a name
   [sports headline] ‘A national treasure’: Steph Curry returns with 47 points as Warriors edge Pelicans
   [sports headline] S.F. pitches 49ers practice facility along with thousands of homes in massive mixed-use vision
-  [sports headline] Broadway’s next star? Ayesha Curry
   [sports headline] Finding Dele: Inside Warriors center Charles Bassey’s quest to reunite with Nigerian coach who found him
   [sports headline] Fights with 49ers defined Santa Clara mayor’s tenure. She has a warning for other cities
   [sports headline] Paint Cooperstown orange and black: Giants managers Bruce Bochy and Dusty Baker belonged all along
-  [sports headline] Brock Purdy’s latest Disney-worthy chapter: Baby No. 2, then 4 TDs in 49ers win
   [sports headline] 49ers wide receiver Keenan Allen shows he has plenty to offer offense
   [sports headline] 49ers blast Giants behind Brock Purdy’s 4 TD passes to improve to 11-1
