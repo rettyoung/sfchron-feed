@@ -1,20 +1,17 @@
 Source used: google_news
-Kept: 28   Blocked: 9
+Kept: 36   Blocked: 6
 
 Kept, by section:
-    28  (unknown)
+    36  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+     5  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] 49ers rookie WR De’Zhaun Stribling nears return to practice. When he’ll play is less certain
+  [sports headline] Warriors’ top 10 plays ranked by efficiency reveal extent of Steph Curry’s impact
+  [national headline] Trump’s ban on medical treatment for transgender youth thwarted by appeals court
   [sports headline] 49ers’ Brock Purdy mastered the art of blind throws. It’s made him an MVP favorite
-  [national headline] Trump lashes out at Kennedy family as honors move to sports arena: ‘They have no clue’
-  [sports headline] 49ers game review: Inside the technique, talent that makes Trent Williams an elite tackle at 38
-  [sports headline] Dusty Baker, Bruce Bochy share memories, hope HOF door opens for Giants’ Posey, Sabean
-  [sports headline] Kyle Shanahan mulls 49ers practice facility move to S.F.; Purdys’ baby gets a name
-  [sports headline] ‘A national treasure’: Steph Curry returns with 47 points as Warriors edge Pelicans
-  [sports headline] S.F. pitches 49ers practice facility along with thousands of homes in massive mixed-use vision
-  [sports headline] Finding Dele: Inside Warriors center Charles Bassey’s quest to reunite with Nigerian coach who found him
-  [sports headline] Fights with 49ers defined Santa Clara mayor’s tenure. She has a warning for other cities
+  [sports headline] ‘He has it like that’: Charles Bassey’s floater has become a legitimate Warriors weapon
+  [sports headline] Inside 49ers WR Brandin Cooks’ passion for flying his jet: ‘It’s like you’re levitating’
