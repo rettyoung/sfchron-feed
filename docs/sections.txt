@@ -1,17 +1,22 @@
 Source used: google_news
-Kept: 36   Blocked: 6
+Kept: 33   Blocked: 11
 
 Kept, by section:
-    36  (unknown)
+    33  (unknown)
 
 Blocked, by reason:
-     5  sports headline
+    10  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Warriors keep running into issues at center. They found a way to make it work against Nikola Jokic
+  [sports headline] Suggestion from Warriors staffer has young 'cornerstones' Brandin Podziemski, Yaxel Lendeborg building chemistry
+  [sports headline] Why can’t the 49ers get off the field on third down? ‘We’ve screwed them up’
+  [sports headline] Arizona leaders warn MLB of economic devastation if lockout disrupts spring training
   [sports headline] 49ers rookie WR De’Zhaun Stribling nears return to practice. When he’ll play is less certain
   [sports headline] Warriors’ top 10 plays ranked by efficiency reveal extent of Steph Curry’s impact
   [national headline] Trump’s ban on medical treatment for transgender youth thwarted by appeals court
   [sports headline] 49ers’ Brock Purdy mastered the art of blind throws. It’s made him an MVP favorite
-  [sports headline] ‘He has it like that’: Charles Bassey’s floater has become a legitimate Warriors weapon
   [sports headline] Inside 49ers WR Brandin Cooks’ passion for flying his jet: ‘It’s like you’re levitating’
+  [sports headline] 49ers game review: Inside the technique, talent that makes Trent Williams an elite tackle at 38
+  [sports headline] ‘Yo, is this real?’ Why Steph Curry’s 47-point explosion is proof Warriors star is better than ever
