@@ -1,15 +1,16 @@
 Source used: google_news
-Kept: 26   Blocked: 5
+Kept: 25   Blocked: 6
 
 Kept, by section:
-    26  (unknown)
+    25  (unknown)
 
 Blocked, by reason:
-     5  sports headline
+     6  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Yaxel Lendeborg again benefits from Steph Curry's presence as Warriors win
   [sports headline] Warriors wing Moses Moody says he’s ahead of schedule and had ‘no setbacks’ in knee rehab
+  [sports headline] 49ers found out early that Mike Evans, despite age and injuries, remains on his game
   [sports headline] 49ers won’t rule out Deebo Samuel, Mike Evans, Dominick Puni vs. Rams on Sunday
   [sports headline] Why can’t the 49ers get off the field on third down? ‘We’ve screwed them up’
-  [sports headline] Arizona leaders warn MLB of economic devastation if lockout disrupts spring training
   [sports headline] 49ers rookie WR De’Zhaun Stribling nears return to practice. When he’ll play is less certain
