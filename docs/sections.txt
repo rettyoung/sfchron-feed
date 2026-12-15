@@ -1,19 +1,20 @@
 Source used: google_news
-Kept: 21   Blocked: 9
+Kept: 24   Blocked: 10
 
 Kept, by section:
-    21  (unknown)
+    24  (unknown)
 
 Blocked, by reason:
-     9  sports headline
+    10  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] How an NBA star’s suggestion led Warriors’ Brandin Podziemski to transform his body and game
   [sports headline] New husband, new dad, new star? How Kaelon Black snapped 49ers’ draft jinx in life-changing year
   [sports headline] 49ers clinch division they were never supposed to win, but there’s no partying: ‘Far from finished’
   [sports headline] 49ers fear cornerback Deommodore Lenoir suffered MCL injury against Rams
   [sports headline] 49ers game grades: Few nits to pick with an NFC West title won by stomping Rams
+  [sports headline] Al Horford working to find his form amid Warriors’ ‘unconventional’ center situation
   [sports headline] Why TV money and franchise values explain the owners’ lockout of MLB players
   [sports headline] Truck Purdy? 49ers superfan turns vintage pickup into a rolling tribute
   [sports headline] Yaxel Lendeborg again benefits from Steph Curry's presence as Warriors win
   [sports headline] Warriors wing Moses Moody says he’s ahead of schedule and had ‘no setbacks’ in knee rehab
-  [sports headline] 49ers won’t rule out Deebo Samuel, Mike Evans, Dominick Puni vs. Rams on Sunday
