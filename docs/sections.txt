@@ -1,16 +1,16 @@
 Source used: google_news
-Kept: 30   Blocked: 6
+Kept: 31   Blocked: 6
 
 Kept, by section:
-    30  (unknown)
+    31  (unknown)
 
 Blocked, by reason:
      6  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] Kicker Eddy Piñeiro won’t discuss his uneven season. Will 49ers risk a change?
+  [sports headline] Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off
+  [sports headline] 49ers game review: The Purdy-Shanahan marriage embodied in one broken play
   [sports headline] How an NBA star’s suggestion led Warriors’ Brandin Podziemski to transform his body and game
   [sports headline] New husband, new dad, new star? How Kaelon Black snapped 49ers’ draft jinx in life-changing year
-  [sports headline] 49ers clinch division they were never supposed to win, but there’s no partying: ‘Far from finished’
   [sports headline] 49ers fear cornerback Deommodore Lenoir suffered MCL injury against Rams
-  [sports headline] 49ers game grades: Few nits to pick with an NFC West title won by stomping Rams
