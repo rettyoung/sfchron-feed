@@ -1,14 +1,17 @@
 Source used: google_news
-Kept: 42   Blocked: 7
+Kept: 43   Blocked: 9
 
 Kept, by section:
-    42  (unknown)
+    43  (unknown)
 
 Blocked, by reason:
-     7  sports headline
+     8  sports headline
+     1  national headline
 
 Blocked headlines (check for false positives):
+  [national headline] Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto
   [sports headline] Jimmy Butler back to doing ‘everything’ on court, says his Warriors return date will be a ‘surprise for everybody’
+  [sports headline] Without Steph Curry, Steve Kerr’s lineup experimentation can’t give Warriors a spark in rough loss to Pacers
   [sports headline] Warriors’ Steph Curry says shooting elbow needed rest: ‘I want to play every night’
   [sports headline] Warriors let a key deadline pass without trading Porzingis. What now?
   [sports headline] Remember when 49ers were Chargers’ preseason punching bag? How things have changed
