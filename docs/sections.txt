@@ -1,14 +1,15 @@
 Source used: google_news
-Kept: 43   Blocked: 9
+Kept: 38   Blocked: 10
 
 Kept, by section:
-    43  (unknown)
+    38  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+     9  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Senate resolution celebrating Golden State Valkyries devolves into floor fight over DEI
   [national headline] Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto
   [sports headline] Jimmy Butler back to doing ‘everything’ on court, says his Warriors return date will be a ‘surprise for everybody’
   [sports headline] Without Steph Curry, Steve Kerr’s lineup experimentation can’t give Warriors a spark in rough loss to Pacers
