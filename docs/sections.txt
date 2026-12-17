@@ -1,16 +1,17 @@
 Source used: google_news
-Kept: 30   Blocked: 6
+Kept: 42   Blocked: 7
 
 Kept, by section:
-    30  (unknown)
+    42  (unknown)
 
 Blocked, by reason:
-     6  sports headline
+     7  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Jimmy Butler back to doing ‘everything’ on court, says his Warriors return date will be a ‘surprise for everybody’
   [sports headline] Warriors’ Steph Curry says shooting elbow needed rest: ‘I want to play every night’
   [sports headline] Warriors let a key deadline pass without trading Porzingis. What now?
   [sports headline] Remember when 49ers were Chargers’ preseason punching bag? How things have changed
   [sports headline] Kicker Eddy Piñeiro won’t discuss his uneven season. Will 49ers risk a change?
-  [sports headline] Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off
+  [sports headline] 49ers fans drive up Chargers ticket prices by $200 ahead of ‘Levi’s South’ takeover
   [sports headline] 49ers game review: The Purdy-Shanahan marriage embodied in one broken play
