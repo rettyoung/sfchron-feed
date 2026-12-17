@@ -1,18 +1,16 @@
 Source used: google_news
-Kept: 31   Blocked: 8
+Kept: 30   Blocked: 6
 
 Kept, by section:
-    31  (unknown)
+    30  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+     6  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Warriors’ Steph Curry says shooting elbow needed rest: ‘I want to play every night’
+  [sports headline] Warriors let a key deadline pass without trading Porzingis. What now?
   [sports headline] Remember when 49ers were Chargers’ preseason punching bag? How things have changed
   [sports headline] Kicker Eddy Piñeiro won’t discuss his uneven season. Will 49ers risk a change?
   [sports headline] Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off
   [sports headline] 49ers game review: The Purdy-Shanahan marriage embodied in one broken play
-  [sports headline] How an NBA star’s suggestion led Warriors’ Brandin Podziemski to transform his body and game
-  [sports headline] New husband, new dad, new star? How Kaelon Black snapped 49ers’ draft jinx in life-changing year
-  [sports headline] 49ers crush Rams 27-12 to clinch NFC West title with four games to spare
-  [sports headline] 49ers fear cornerback Deommodore Lenoir suffered MCL injury against Rams
