@@ -1,11 +1,11 @@
 Source used: google_news
-Kept: 38   Blocked: 10
+Kept: 37   Blocked: 8
 
 Kept, by section:
-    38  (unknown)
+    37  (unknown)
 
 Blocked, by reason:
-     9  sports headline
+     7  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
@@ -17,5 +17,3 @@ Blocked headlines (check for false positives):
   [sports headline] Warriors let a key deadline pass without trading Porzingis. What now?
   [sports headline] Remember when 49ers were Chargers’ preseason punching bag? How things have changed
   [sports headline] Kicker Eddy Piñeiro won’t discuss his uneven season. Will 49ers risk a change?
-  [sports headline] 49ers fans drive up Chargers ticket prices by $200 ahead of ‘Levi’s South’ takeover
-  [sports headline] 49ers game review: The Purdy-Shanahan marriage embodied in one broken play
