@@ -1,14 +1,16 @@
 Source used: google_news
-Kept: 37   Blocked: 11
+Kept: 39   Blocked: 13
 
 Kept, by section:
-    37  (unknown)
+    39  (unknown)
 
 Blocked, by reason:
-    10  sports headline
+    12  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Justin Bieber is a 49ers fan now, thanks to a former Chronicle ‘Athlete of the Week’
+  [sports headline] 49ers hold on to beat Chargers amid injuries, missed kicks and a punched Gatorade cooler
   [sports headline] 49ers star receiver Mike Evans injures other Achilles, reportedly could miss multiple weeks
   [sports headline] 49ers fan fights keep going viral. Are the brawls becoming more common?
   [sports headline] ‘I call him a hero’: Why Steph Curry made a surprise visit at a Pacers coach’s clothing drive
