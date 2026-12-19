@@ -1,24 +1,23 @@
 Source used: google_news
-Kept: 39   Blocked: 13
+Kept: 28   Blocked: 12
 
 Kept, by section:
-    39  (unknown)
+    28  (unknown)
 
 Blocked, by reason:
-    12  sports headline
+    11  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Justin Bieber is a 49ers fan now, thanks to a former Chronicle ‘Athlete of the Week’
+  [sports headline] MLB responds to Giants pitchers’ Pride protest by getting rid of Pride hats, uniforms
+  [sports headline] 49ers’ Shanahan sanguine over Mike Evans’ new Achilles injury, ‘didn’t seem as bad as the last one’
+  [sports headline] 49ers have a new fan in Justin Bieber, thanks to a former Chronicle ‘Athlete of the Week’
   [sports headline] 49ers hold on to beat Chargers amid injuries, missed kicks and a punched Gatorade cooler
   [sports headline] 49ers star receiver Mike Evans injures other Achilles, reportedly could miss multiple weeks
   [sports headline] 49ers fan fights keep going viral. Are the brawls becoming more common?
-  [sports headline] ‘I call him a hero’: Why Steph Curry made a surprise visit at a Pacers coach’s clothing drive
   [sports headline] Senate resolution celebrating Golden State Valkyries devolves into floor fight over DEI
   [national headline] Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto
   [sports headline] Jimmy Butler back to doing ‘everything’ on court, says his Warriors return date will be a ‘surprise for everybody’
-  [sports headline] Nuggets trade Aaron Gordon, a key part in capturing 2023 NBA title, to Clippers in multiplayer deal
   [sports headline] Warriors’ Steph Curry says shooting elbow needed rest: ‘I want to play every night’
   [sports headline] Warriors let a key deadline pass without trading Porzingis. What now?
   [sports headline] Remember when 49ers were Chargers’ preseason punching bag? How things have changed
-  [sports headline] 49ers fans drive up Chargers ticket prices by $200 ahead of ‘Levi’s South’ takeover
