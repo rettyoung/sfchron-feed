@@ -1,21 +1,18 @@
 Source used: google_news
-Kept: 32   Blocked: 14
+Kept: 39   Blocked: 11
 
 Kept, by section:
-    32  (unknown)
+    39  (unknown)
 
 Blocked, by reason:
-    13  sports headline
+    10  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
-  [sports headline] 49ers game review: How Brock Purdy has found a sweet spot thanks to violent thoughts
+  [sports headline] Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors
   [sports headline] MLB responds to Giants pitchers’ Pride protest by getting rid of Pride hats, uniforms
-  [sports headline] 49ers’ Shanahan sanguine over Mike Evans’ new Achilles injury, ‘didn’t seem as bad as the last one’
   [sports headline] 49ers have a new fan in Justin Bieber, thanks to a former Chronicle ‘Athlete of the Week’
   [sports headline] 49ers hold on to beat Chargers amid injuries, missed kicks and a punched Gatorade cooler
-  [sports headline] 49ers star receiver Mike Evans injures other Achilles, reportedly could miss multiple weeks
-  [sports headline] 49ers fan fights keep going viral. Are the brawls becoming more common?
   [sports headline] ‘I call him a hero’: Why Steph Curry made a surprise visit at a Pacers coach’s clothing drive
   [sports headline] Senate resolution celebrating Golden State Valkyries devolves into floor fight over DEI
   [national headline] Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto
