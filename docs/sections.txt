@@ -1,12 +1,11 @@
 Source used: google_news
-Kept: 38   Blocked: 10
+Kept: 34   Blocked: 9
 
 Kept, by section:
-    38  (unknown)
+    34  (unknown)
 
 Blocked, by reason:
      9  sports headline
-     1  national headline
 
 Blocked headlines (check for false positives):
   [sports headline] Senate passes resolution honoring Golden State Valkyries, a day after Republicans blocked it in DEI fight
@@ -18,4 +17,3 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers star receiver Mike Evans injures other Achilles, reportedly could miss multiple weeks
   [sports headline] ‘I call him a hero’: Why Steph Curry made a surprise visit at a Pacers coach’s clothing drive
   [sports headline] Senate resolution celebrating Golden State Valkyries devolves into floor fight over DEI
-  [national headline] Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto
