@@ -1,18 +1,18 @@
 Source used: google_news
-Kept: 32   Blocked: 8
+Kept: 29   Blocked: 8
 
 Kept, by section:
-    32  (unknown)
+    29  (unknown)
 
 Blocked, by reason:
      8  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
   [sports headline] Yaxel Lendeborg’s defense is hurting Warriors. Why has it been a struggle, and what’s the fix?
   [sports headline] Senate passes resolution honoring Golden State Valkyries, a day after Republicans blocked it in DEI fight
   [sports headline] Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors
   [sports headline] 49ers game review: How Brock Purdy has found a sweet spot thanks to violent thoughts
   [sports headline] MLB responds to Giants pitchers’ Pride protest by getting rid of Pride hats, uniforms
+  [sports headline] 49ers’ Shanahan sanguine over Mike Evans’ new Achilles injury, ‘didn’t seem as bad as the last one’
   [sports headline] 49ers have a new fan in Justin Bieber, thanks to a former Chronicle ‘Athlete of the Week’
-  [sports headline] 49ers hold on to beat Chargers amid injuries, missed kicks and a punched Gatorade cooler
-  [sports headline] 49ers star receiver Mike Evans injures other Achilles, reportedly could miss multiple weeks
