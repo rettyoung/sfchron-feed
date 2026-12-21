@@ -1,11 +1,11 @@
 Source used: google_news
-Kept: 29   Blocked: 8
+Kept: 37   Blocked: 7
 
 Kept, by section:
-    29  (unknown)
+    37  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+     7  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
@@ -15,4 +15,3 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers game review: How Brock Purdy has found a sweet spot thanks to violent thoughts
   [sports headline] MLB responds to Giants pitchers’ Pride protest by getting rid of Pride hats, uniforms
   [sports headline] 49ers’ Shanahan sanguine over Mike Evans’ new Achilles injury, ‘didn’t seem as bad as the last one’
-  [sports headline] 49ers have a new fan in Justin Bieber, thanks to a former Chronicle ‘Athlete of the Week’
