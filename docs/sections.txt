@@ -1,17 +1,17 @@
 Source used: google_news
-Kept: 37   Blocked: 7
+Kept: 34   Blocked: 7
 
 Kept, by section:
-    37  (unknown)
+    34  (unknown)
 
 Blocked, by reason:
      7  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Inside the 49ers’ ‘Bad Hands Club,’ where busted fingers are a badge of honor
   [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
   [sports headline] Yaxel Lendeborg’s defense is hurting Warriors. Why has it been a struggle, and what’s the fix?
+  [sports headline] Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43
   [sports headline] Senate passes resolution honoring Golden State Valkyries, a day after Republicans blocked it in DEI fight
-  [sports headline] Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors
   [sports headline] 49ers game review: How Brock Purdy has found a sweet spot thanks to violent thoughts
   [sports headline] MLB responds to Giants pitchers’ Pride protest by getting rid of Pride hats, uniforms
-  [sports headline] 49ers’ Shanahan sanguine over Mike Evans’ new Achilles injury, ‘didn’t seem as bad as the last one’
