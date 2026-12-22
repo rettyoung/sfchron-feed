@@ -1,17 +1,15 @@
 Source used: google_news
-Kept: 34   Blocked: 7
+Kept: 28   Blocked: 5
 
 Kept, by section:
-    34  (unknown)
+    28  (unknown)
 
 Blocked, by reason:
-     7  sports headline
+     5  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] MLB’s Pride Night uniform ban bails out Giants. Rebuilding fan trust won’t be as easy
+  [sports headline] After MLB bans Pride hats, Krukow and protesting pitcher suggest how to bring them back
   [sports headline] Inside the 49ers’ ‘Bad Hands Club,’ where busted fingers are a badge of honor
   [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
   [sports headline] Yaxel Lendeborg’s defense is hurting Warriors. Why has it been a struggle, and what’s the fix?
-  [sports headline] Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43
-  [sports headline] Senate passes resolution honoring Golden State Valkyries, a day after Republicans blocked it in DEI fight
-  [sports headline] 49ers game review: How Brock Purdy has found a sweet spot thanks to violent thoughts
-  [sports headline] MLB responds to Giants pitchers’ Pride protest by getting rid of Pride hats, uniforms
