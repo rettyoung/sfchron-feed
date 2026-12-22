@@ -1,21 +1,20 @@
 Source used: google_news
-Kept: 42   Blocked: 10
+Kept: 47   Blocked: 9
 
 Kept, by section:
-    42  (unknown)
+    47  (unknown)
 
 Blocked, by reason:
-     9  sports headline
+     8  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
   [sports headline] MLB’s Pride Night uniform ban bails out Giants. Rebuilding fan trust won’t be as easy
   [sports headline] How Warriors’ Yaxel Lendeborg, Will Richard bond over not-so-friendly games of ‘Rocket League’
   [sports headline] After MLB bans Pride hats, Krukow and protesting pitcher suggest how to bring them back
+  [sports headline] Commanders grappling with yet another missed opportunity as playoff chances fade
   [sports headline] Inside the 49ers’ ‘Bad Hands Club,’ where busted fingers are a badge of honor
   [national headline] Trump’s DOJ accused 40 Californians of voter fraud before the midterms. Will the charges stick?
   [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
   [sports headline] Yaxel Lendeborg’s defense is hurting Warriors. Why has it been a struggle, and what’s the fix?
-  [sports headline] Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43
   [sports headline] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must
-  [sports headline] Senate passes resolution honoring Golden State Valkyries, a day after Republicans blocked it in DEI fight
