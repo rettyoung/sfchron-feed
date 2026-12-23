@@ -1,14 +1,16 @@
 Source used: google_news
-Kept: 47   Blocked: 9
+Kept: 49   Blocked: 11
 
 Kept, by section:
-    47  (unknown)
+    49  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+    10  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] 49ers’ Week 17 game against Eagles loses primetime slot to Broncos-Patriots
+  [sports headline] Chiefs rematch a reminder of how 49ers’ ‘scars’ propelled them back to top of NFL
   [sports headline] MLB’s Pride Night uniform ban bails out Giants. Rebuilding fan trust won’t be as easy
   [sports headline] How Warriors’ Yaxel Lendeborg, Will Richard bond over not-so-friendly games of ‘Rocket League’
   [sports headline] After MLB bans Pride hats, Krukow and protesting pitcher suggest how to bring them back
