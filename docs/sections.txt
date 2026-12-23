@@ -1,12 +1,11 @@
 Source used: google_news
-Kept: 54   Blocked: 14
+Kept: 54   Blocked: 12
 
 Kept, by section:
     54  (unknown)
 
 Blocked, by reason:
-    13  sports headline
-     1  national headline
+    12  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] Warriors, shorthanded again, try new lineup to no avail against Mavericks
@@ -20,6 +19,4 @@ Blocked headlines (check for false positives):
   [sports headline] After MLB bans Pride hats, Krukow and protesting pitcher suggest how to bring them back
   [sports headline] Commanders grappling with yet another missed opportunity as playoff chances fade
   [sports headline] Inside the 49ers’ ‘Bad Hands Club,’ where busted fingers are a badge of honor
-  [national headline] Trump’s DOJ accused 40 Californians of voter fraud before the midterms. Will the charges stick?
   [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
-  [sports headline] Yaxel Lendeborg’s defense is hurting Warriors. Why has it been a struggle, and what’s the fix?
