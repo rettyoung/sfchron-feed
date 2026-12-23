@@ -1,17 +1,18 @@
 Source used: google_news
-Kept: 42   Blocked: 13
+Kept: 54   Blocked: 14
 
 Kept, by section:
-    42  (unknown)
+    54  (unknown)
 
 Blocked, by reason:
-    12  sports headline
+    13  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
   [sports headline] Warriors, shorthanded again, try new lineup to no avail against Mavericks
   [sports headline] 49ers work out trio of free-agent kickers as Eddy Piñeiro’s struggles persist
   [sports headline] Warriors’ Steph Curry, Draymond Green sit out game against Mavericks on Tuesday
+  [sports headline] What does NBA expansion look like, including what are the team names, when and where they will play
   [sports headline] 49ers’ Week 17 game against Eagles loses primetime slot to Broncos-Patriots
   [sports headline] Chiefs rematch a reminder of how 49ers’ ‘scars’ propelled them back to top of NFL
   [sports headline] MLB’s Pride Night uniform ban bails out Giants. Rebuilding fan trust won’t be as easy
@@ -21,4 +22,4 @@ Blocked headlines (check for false positives):
   [sports headline] Inside the 49ers’ ‘Bad Hands Club,’ where busted fingers are a badge of honor
   [national headline] Trump’s DOJ accused 40 Californians of voter fraud before the midterms. Will the charges stick?
   [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
-  [sports headline] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must
+  [sports headline] Yaxel Lendeborg’s defense is hurting Warriors. Why has it been a struggle, and what’s the fix?
