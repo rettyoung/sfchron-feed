@@ -1,13 +1,15 @@
 Source used: google_news
-Kept: 58   Blocked: 12
+Kept: 65   Blocked: 14
 
 Kept, by section:
-    58  (unknown)
+    65  (unknown)
 
 Blocked, by reason:
-    12  sports headline
+    14  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] New low for Warriors? Ailing Steph Curry can’t save them in ugly loss to Clippers
+  [sports headline] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’
   [sports headline] 49ers postpone WR De’Zhaun Stribling’s practice return. Is his season over?
   [sports headline] Warriors, shorthanded again, try new lineup to no avail against Mavericks
   [sports headline] Warriors’ Steph Curry, Draymond Green sit out game against Mavericks on Tuesday
@@ -16,7 +18,7 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers’ Week 17 game against Eagles loses primetime slot to Broncos-Patriots
   [sports headline] Chiefs rematch a reminder of how 49ers’ ‘scars’ propelled them back to top of NFL
   [sports headline] MLB’s Pride Night uniform ban bails out Giants. Rebuilding fan trust won’t be as easy
+  [sports headline] How Warriors’ Yaxel Lendeborg, Will Richard bond over not-so-friendly games of ‘Rocket League’
   [sports headline] After MLB bans Pride hats, Krukow and protesting pitcher suggest how to bring them back
   [sports headline] Commanders grappling with yet another missed opportunity as playoff chances fade
   [sports headline] Inside the 49ers’ ‘Bad Hands Club,’ where busted fingers are a badge of honor
-  [sports headline] Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks
