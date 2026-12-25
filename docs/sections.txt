@@ -1,11 +1,11 @@
 Source used: google_news
-Kept: 72   Blocked: 13
+Kept: 68   Blocked: 11
 
 Kept, by section:
-    72  (unknown)
+    68  (unknown)
 
 Blocked, by reason:
-    13  sports headline
+    11  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] 49ers-Chiefs roundtable: Amid Mahomes’ struggles, how much of a threat is K.C.?
@@ -19,5 +19,3 @@ Blocked headlines (check for false positives):
   [sports headline] What does NBA expansion look like, including what are the team names, when and where they will play
   [sports headline] 49ers’ Week 17 game against Eagles loses primetime slot to Broncos-Patriots
   [sports headline] Chiefs rematch a reminder of how 49ers’ ‘scars’ propelled them back to top of NFL
-  [sports headline] MLB’s Pride Night uniform ban bails out Giants. Rebuilding fan trust won’t be as easy
-  [sports headline] How Warriors’ Yaxel Lendeborg, Will Richard bond over not-so-friendly games of ‘Rocket League’
