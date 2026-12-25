@@ -1,14 +1,13 @@
 Source used: google_news
-Kept: 63   Blocked: 11
+Kept: 63   Blocked: 8
 
 Kept, by section:
     63  (unknown)
 
 Blocked, by reason:
-    11  sports headline
+     8  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] 49ers-Chiefs roundtable: Amid Mahomes’ struggles, how much of a threat is K.C.?
   [sports headline] Warriors’ Steph Curry ditches sleeve, scores 32 amid confounding injury in loss to Clippers
   [sports headline] Are Jimmy Butler and Moses Moody enough to save Warriors? Trade deadline looms large
   [sports headline] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’
@@ -17,5 +16,3 @@ Blocked headlines (check for false positives):
   [sports headline] Warriors’ Steph Curry, Draymond Green sit out game against Mavericks on Tuesday
   [sports headline] 49ers work out trio of free-agent kickers as Eddy Piñeiro’s struggles persist
   [sports headline] What does NBA expansion look like, including what are the team names, when and where they will play
-  [sports headline] 49ers’ Week 17 game against Eagles loses primetime slot to Broncos-Patriots
-  [sports headline] Chiefs rematch a reminder of how 49ers’ ‘scars’ propelled them back to top of NFL
