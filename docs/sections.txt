@@ -1,86 +1,18 @@
-Source used: sitemap
-Kept: 39   Blocked: 81
+Source used: google_news
+Kept: 46   Blocked: 8
 
 Kept, by section:
-     6  entertainment
-     6  news
-     5  bayarea
-     4  food
-     4  crime
-     2  weather
-     2  earthquakes
-     2  california
-     2  opinion
-     1  living
-     1  california-wildfires
-     1  sf
-     1  travel
-     1  business
-     1  politics
+    46  (unknown)
 
 Blocked, by reason:
-    56  section:sports
-    18  section:world
-     7  national headline
+     8  sports headline
 
 Blocked headlines (check for false positives):
-  [section:sports] South Africa wins the toss and elects to bat against England in the second cricket test
-  [section:sports] Stephen Curry scores 23 points in Warriors' 116-108 Christmas night loss to Nuggets with hurt elbow
-  [section:sports] Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak
-  [section:sports] Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand
-  [section:sports] McVay doesn’t mince words: ‘There’s no excuse’ after 4th-down play call in Rams’ loss to Seahawks
-  [section:sports] Stephen Curry-Draymond Green duo falls flat in Warriors’ loss to Nuggets
-  [section:sports] Jokic posts 205th career triple-double as Nuggets beat Warriors 116-108 in Christmas nightcap
-  [section:sports] Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale
-  [section:sports] Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position
-  [section:sports] Tribeca Loyal first out of the harbor in the annual Sydney to Hobart yacht race
-  [section:world] Bangladesh's ousted leader Hasina to return home Monday as tensions rise in the country
-  [section:sports] Donte DiVincenzo rejoins the Timberwolves for Christmas, 8 months after tearing his Achilles tendon
-  [section:sports] Seattle stops Matthew Stafford on fourth down, beats Los Angeles 20-13
-  [section:world] Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village
-  [section:sports] Bay Area sports calendar, Dec. 26-27
-  [section:sports] Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain
-  [section:sports] DJ Moore shakes off knee injury, catches 46-yard TD as Bills gain inside track to AFC's top seed
-  [section:sports] Christmas family time: LeBron and Bronny James guard each other in another NBA first
-  [section:sports] 49ers wrestling with immediate needs, injuries and NFC’s top seed not yet earned
-  [section:sports] Karl-Anthony Towns says he was surprised to get extension from Knicks after they had delayed talks
-  [section:world] Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
-  [section:world] In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession
-  [section:world] A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead
-  [section:sports] Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot
-  [section:sports] LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return
-  [section:sports] Raiders' Maxx Crosby questionable vs Titans; Michael Mayer, Jeremy Chinn out
-  [section:sports] Pass the eggnog: Celtics taste the NBA's second biggest Christmas Day blowout
-  [section:sports] Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai
-  [section:sports] NFL Inactive Report
-  [section:sports] Weekend Time Schedule
-  [section:sports] Bucks terminate Gary Trent Jr.'s contract after NBA cap-circumvention probe
-  [section:sports] Receivers Mike Evans, Deebo Samuel among 49ers ruled out for game against Chiefs
-  [section:sports] Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams
-  [section:world] Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten
-  [section:sports] After big-game heartbreak, can 49ers beat Chiefs’ Patrick Mahomes when he appears vulnerable?
-  [section:sports] Wembanyama uses another huge game on Christmas to make sure the Spurs finish the Knicks this time
-  [section:sports] Mike Evans and Deebo Samuel are ruled out for the 49ers against the Chiefs
-  [section:world] An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news
-  [section:world] Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues
-  [section:sports] Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch
-  [national headline] Trump questions suspected Russian sabotage behind Serbia blasts
-  [section:world] Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations
-  [section:world] Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says
-  [section:world] Japan defense minister admits communication failures as army death scandal widens
-  [section:sports] Today in Sports - Boston Red Sox reach agreement to trade pitching slugger Babe Ruth to NY Yankees
-  [section:sports] Zach Ertz shut out of catches after needing only 1 to set Eagles' career franchise record with 590
-  [section:sports] Tribe to miss rest of England’s cricket tour of South Africa after eye surgery
-  [section:world] The North Koreans risking all on the perilous journey to reach South Korea
-  [section:world] Shares fall in Japan and China after US stocks finish a second straight winning week
-  [section:world] Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike
-  [section:world] Serbia's presidential vote this weekend overshadowed by explosives factory blasts
-  [national headline] Trump says he will sign a bill curbing China's access to advanced US computing chips
-  [section:sports] Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly
-  [section:sports] Michigan Sportswatch Daily Listings
-  [section:sports] Mid-Atlantic Sportswatch Daily Listings
-  [section:sports] Pennsylvania Sportswatch Daily Listings
-  [section:sports] Bay Area sports calendar, Dec. 25-27
-  [section:sports] Jackson Arnold, Kayden McGee help UNLV beat San Diego State 47-25 at Hawaii Bowl
-  [section:sports] Friday's Time Schedule
-  [national headline] Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran
+  [sports headline] 49ers wrestling with immediate needs, injuries and NFC’s top seed not yet earned
+  [sports headline] Receivers Mike Evans, Deebo Samuel among 49ers ruled out for game against Chiefs
+  [sports headline] After big-game heartbreak, can 49ers beat Chiefs’ Patrick Mahomes when he appears vulnerable?
+  [sports headline] 49ers-Chiefs roundtable: Amid Mahomes’ struggles, how much of a threat is K.C.?
+  [sports headline] Warriors’ Steph Curry ditches sleeve, scores 32 amid confounding injury in loss to Clippers
+  [sports headline] Are Jimmy Butler and Moses Moody enough to save Warriors? Trade deadline looms large
+  [sports headline] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’
+  [sports headline] 49ers postpone WR De’Zhaun Stribling’s practice return. Is his season over?
