@@ -1,18 +1,17 @@
 Source used: google_news
-Kept: 63   Blocked: 8
+Kept: 62   Blocked: 7
 
 Kept, by section:
-    63  (unknown)
+    62  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+     7  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Warriors’ Steph Curry ditches sleeve, scores 32 amid confounding injury in loss to Clippers
+  [sports headline] Receivers Mike Evans, Deebo Samuel among 49ers ruled out for game against Chiefs
   [sports headline] Are Jimmy Butler and Moses Moody enough to save Warriors? Trade deadline looms large
+  [sports headline] Warriors’ Steph Curry ditches sleeve, scores 32 amid confounding injury in loss to Clippers
   [sports headline] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’
   [sports headline] 49ers postpone WR De’Zhaun Stribling’s practice return. Is his season over?
   [sports headline] Warriors, shorthanded again, try new lineup to no avail against Mavericks
   [sports headline] Warriors’ Steph Curry, Draymond Green sit out game against Mavericks on Tuesday
-  [sports headline] 49ers work out trio of free-agent kickers as Eddy Piñeiro’s struggles persist
-  [sports headline] What does NBA expansion look like, including what are the team names, when and where they will play
