@@ -1,13 +1,14 @@
 Source used: google_news
-Kept: 46   Blocked: 8
+Kept: 52   Blocked: 9
 
 Kept, by section:
-    46  (unknown)
+    52  (unknown)
 
 Blocked, by reason:
-     8  sports headline
+     9  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?
   [sports headline] Top 10 Bay Area sports moments of 2026: From Giants’ debacle to Valkyries’ title
   [sports headline] With Steph Curry not at his best, Warriors fall flat in loss to Nuggets
   [sports headline] 49ers wrestling with immediate needs, injuries and NFC’s top seed not yet earned
