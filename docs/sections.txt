@@ -1,13 +1,15 @@
 Source used: google_news
-Kept: 52   Blocked: 9
+Kept: 48   Blocked: 10
 
 Kept, by section:
-    52  (unknown)
+    48  (unknown)
 
 Blocked, by reason:
      9  sports headline
+     1  national headline
 
 Blocked headlines (check for false positives):
+  [national headline] There’s a backlash against Trump’s attacks on DEI at universities, and it’s working
   [sports headline] The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?
   [sports headline] Top 10 Bay Area sports moments of 2026: From Giants’ debacle to Valkyries’ title
   [sports headline] With Steph Curry not at his best, Warriors fall flat in loss to Nuggets
