@@ -1,18 +1,18 @@
 Source used: google_news
-Kept: 46   Blocked: 13
+Kept: 50   Blocked: 13
 
 Kept, by section:
-    46  (unknown)
+    50  (unknown)
 
 Blocked, by reason:
     12  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Chiefs throw brakes on Brock Purdy and 49ers in S.F.’s ugliest loss of season
   [sports headline] Steph Curry injures knee, Lendeborg stars as Warriors edge Timberwolves
   [sports headline] 49ers’ Kyle Shanahan gets roasted for clock management. Is his strategic obsession justified?
   [sports headline] 49ers’ Shanahan chides big penalty disparity, three calls on WR: ‘It’s a big deal’
-  [sports headline] Chiefs throw brakes on Brock Purdy and 49ers in S.F.’s ugliest loss of season
   [sports headline] 49ers meet their Kryptonite in Kansas City, as emotional defeat exposes vulnerabilities
   [sports headline] 49ers game grades: Don’t hand Brock Purdy, Kyle Shanahan all those awards just yet
   [national headline] There’s a backlash against Trump’s attacks on DEI at universities, and it’s working
