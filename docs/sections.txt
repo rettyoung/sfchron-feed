@@ -1,14 +1,15 @@
 Source used: google_news
-Kept: 40   Blocked: 8
+Kept: 45   Blocked: 9
 
 Kept, by section:
-    40  (unknown)
+    45  (unknown)
 
 Blocked, by reason:
-     7  sports headline
+     8  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Chiefs throw brakes on Brock Purdy and 49ers in S.F.’s ugliest loss of season
   [national headline] There’s a backlash against Trump’s attacks on DEI at universities, and it’s working
   [sports headline] The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?
   [sports headline] Top 10 Bay Area sports moments of 2026: From Giants’ debacle to Valkyries’ title
