@@ -1,14 +1,16 @@
 Source used: google_news
-Kept: 50   Blocked: 13
+Kept: 52   Blocked: 12
 
 Kept, by section:
-    50  (unknown)
+    52  (unknown)
 
 Blocked, by reason:
-    12  sports headline
+    11  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] 49ers’ defensive line takes hit with injuries to Romello Height, Mykel Williams
+  [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
   [sports headline] Chiefs throw brakes on Brock Purdy and 49ers in S.F.’s ugliest loss of season
   [sports headline] Steph Curry injures knee, Lendeborg stars as Warriors edge Timberwolves
   [sports headline] 49ers’ Kyle Shanahan gets roasted for clock management. Is his strategic obsession justified?
@@ -19,6 +21,3 @@ Blocked headlines (check for false positives):
   [sports headline] The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?
   [sports headline] Top 10 Bay Area sports moments of 2026: From Giants’ debacle to Valkyries’ title
   [sports headline] With Steph Curry not at his best, Warriors fall flat in loss to Nuggets
-  [sports headline] 49ers wrestling with immediate needs, injuries and NFC’s top seed not yet earned
-  [sports headline] Receivers Mike Evans, Deebo Samuel among 49ers ruled out for game against Chiefs
-  [sports headline] After big-game heartbreak, can 49ers beat Chiefs’ Patrick Mahomes when he appears vulnerable?
