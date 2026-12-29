@@ -1,14 +1,15 @@
 Source used: google_news
-Kept: 52   Blocked: 12
+Kept: 62   Blocked: 11
 
 Kept, by section:
-    52  (unknown)
+    62  (unknown)
 
 Blocked, by reason:
-    11  sports headline
+    10  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Brandon Williams scores career-high 34 but Warriors’ comeback falls short in Phoenix
   [sports headline] 49ers’ defensive line takes hit with injuries to Romello Height, Mykel Williams
   [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
   [sports headline] Chiefs throw brakes on Brock Purdy and 49ers in S.F.’s ugliest loss of season
@@ -19,5 +20,3 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers game grades: Don’t hand Brock Purdy, Kyle Shanahan all those awards just yet
   [national headline] There’s a backlash against Trump’s attacks on DEI at universities, and it’s working
   [sports headline] The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?
-  [sports headline] Top 10 Bay Area sports moments of 2026: From Giants’ debacle to Valkyries’ title
-  [sports headline] With Steph Curry not at his best, Warriors fall flat in loss to Nuggets
