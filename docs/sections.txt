@@ -1,14 +1,17 @@
 Source used: google_news
-Kept: 62   Blocked: 11
+Kept: 62   Blocked: 14
 
 Kept, by section:
     62  (unknown)
 
 Blocked, by reason:
-    10  sports headline
+    13  sports headline
      1  national headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
+  [sports headline] Draymond Green timeline: Defiant and dramatic, defensive star helped define Warriors dynasty
+  [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
   [sports headline] Brandon Williams scores career-high 34 but Warriors’ comeback falls short in Phoenix
   [sports headline] 49ers’ defensive line takes hit with injuries to Romello Height, Mykel Williams
   [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
