@@ -1,11 +1,11 @@
 Source used: google_news
-Kept: 64   Blocked: 11
+Kept: 66   Blocked: 14
 
 Kept, by section:
-    64  (unknown)
+    66  (unknown)
 
 Blocked, by reason:
-    11  sports headline
+    14  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
@@ -14,8 +14,11 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers game review: Andy Reid sealed a win with a play that was a reminder of past pain
   [sports headline] Draymond Green timeline: Defiant and dramatic, defensive star helped define Warriors dynasty
   [sports headline] Brandon Williams scores career-high 34 but Warriors’ comeback falls short in Phoenix
+  [sports headline] Warriors’ Steve Kerr bashes U.S. strike on Cuba: ‘Why are we continuing to find these wars?’
   [sports headline] 49ers’ defensive line takes hit with injuries to Romello Height, Mykel Williams
   [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
+  [sports headline] Chiefs throw brakes on Brock Purdy and 49ers in S.F.’s ugliest loss of season
   [sports headline] Steph Curry injures knee, Lendeborg stars as Warriors edge Timberwolves
+  [sports headline] 49ers’ Kyle Shanahan gets roasted for clock management. Is his strategic obsession justified?
   [sports headline] 49ers’ Shanahan chides big penalty disparity, three calls on WR: ‘It’s a big deal’
   [sports headline] 49ers game grades: Don’t hand Brock Purdy, Kyle Shanahan all those awards just yet
