@@ -1,25 +1,21 @@
 Source used: google_news
-Kept: 62   Blocked: 14
+Kept: 64   Blocked: 11
 
 Kept, by section:
-    62  (unknown)
+    64  (unknown)
 
 Blocked, by reason:
-    13  sports headline
-     1  national headline
+    11  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
-  [sports headline] Draymond Green timeline: Defiant and dramatic, defensive star helped define Warriors dynasty
   [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
+  [sports headline] 49ers’ Frank Gore, NFL’s No. 3 rusher, snubbed in second year of Hall of Fame eligibility
+  [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
+  [sports headline] 49ers game review: Andy Reid sealed a win with a play that was a reminder of past pain
+  [sports headline] Draymond Green timeline: Defiant and dramatic, defensive star helped define Warriors dynasty
   [sports headline] Brandon Williams scores career-high 34 but Warriors’ comeback falls short in Phoenix
   [sports headline] 49ers’ defensive line takes hit with injuries to Romello Height, Mykel Williams
   [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
-  [sports headline] Chiefs throw brakes on Brock Purdy and 49ers in S.F.’s ugliest loss of season
   [sports headline] Steph Curry injures knee, Lendeborg stars as Warriors edge Timberwolves
-  [sports headline] 49ers’ Kyle Shanahan gets roasted for clock management. Is his strategic obsession justified?
   [sports headline] 49ers’ Shanahan chides big penalty disparity, three calls on WR: ‘It’s a big deal’
-  [sports headline] 49ers meet their Kryptonite in Kansas City, as emotional defeat exposes vulnerabilities
   [sports headline] 49ers game grades: Don’t hand Brock Purdy, Kyle Shanahan all those awards just yet
-  [national headline] There’s a backlash against Trump’s attacks on DEI at universities, and it’s working
-  [sports headline] The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?
