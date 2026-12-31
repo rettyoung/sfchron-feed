@@ -1,11 +1,11 @@
 Source used: google_news
-Kept: 69   Blocked: 14
+Kept: 72   Blocked: 13
 
 Kept, by section:
-    69  (unknown)
+    72  (unknown)
 
 Blocked, by reason:
-    14  sports headline
+    13  sports headline
 
 Blocked headlines (check for false positives):
   [sports headline] Warriors eke out win over Rockets after swapping Draymond Green’s locker for Anthony Davis’s
@@ -15,7 +15,6 @@ Blocked headlines (check for false positives):
   [sports headline] Could these three 49ers pull off rare trifecta winning major NFL awards?
   [sports headline] As MLB makes claims on unprofitability, politicians threaten baseball’s antitrust exemption
   [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
-  [sports headline] 49ers’ Frank Gore, NFL’s No. 3 rusher, snubbed in second year of Hall of Fame eligibility
   [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
   [sports headline] 49ers game review: Andy Reid sealed a win with a play that was a reminder of past pain
   [sports headline] Draymond Green timeline: Defiant and dramatic, defensive star helped define Warriors dynasty
