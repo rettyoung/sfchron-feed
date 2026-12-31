@@ -1,13 +1,16 @@
 Source used: google_news
-Kept: 76   Blocked: 13
+Kept: 69   Blocked: 14
 
 Kept, by section:
-    76  (unknown)
+    69  (unknown)
 
 Blocked, by reason:
-    13  sports headline
+    14  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Warriors eke out win over Rockets after swapping Draymond Green’s locker for Anthony Davis’s
+  [sports headline] Getting Anthony Davis also cost Warriors Moses Moody, once a piece of their future
+  [sports headline] Ten 49ers earn Pro Bowl nods. At 34, first-timer Jake Brendel reflects on unique journey
   [sports headline] As 49ers’ De’Zhaun Stribling returns to practice, Shanahan tempers expectations
   [sports headline] Could these three 49ers pull off rare trifecta winning major NFL awards?
   [sports headline] As MLB makes claims on unprofitability, politicians threaten baseball’s antitrust exemption
@@ -19,5 +22,3 @@ Blocked headlines (check for false positives):
   [sports headline] Warriors’ Steve Kerr bashes U.S. strike on Cuba: ‘Why are we continuing to find these wars?’
   [sports headline] 49ers’ defensive line takes hit with injuries to Romello Height, Mykel Williams
   [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
-  [sports headline] Steph Curry injures knee, Lendeborg stars as Warriors edge Timberwolves
-  [sports headline] 49ers’ Shanahan chides big penalty disparity, three calls on WR: ‘It’s a big deal’
