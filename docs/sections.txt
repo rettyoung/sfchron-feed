@@ -1,13 +1,16 @@
 Source used: google_news
-Kept: 64   Blocked: 11
+Kept: 76   Blocked: 13
 
 Kept, by section:
-    64  (unknown)
+    76  (unknown)
 
 Blocked, by reason:
-    11  sports headline
+    13  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] As 49ers’ De’Zhaun Stribling returns to practice, Shanahan tempers expectations
+  [sports headline] Could these three 49ers pull off rare trifecta winning major NFL awards?
+  [sports headline] As MLB makes claims on unprofitability, politicians threaten baseball’s antitrust exemption
   [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
   [sports headline] 49ers’ Frank Gore, NFL’s No. 3 rusher, snubbed in second year of Hall of Fame eligibility
   [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
@@ -18,4 +21,3 @@ Blocked headlines (check for false positives):
   [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
   [sports headline] Steph Curry injures knee, Lendeborg stars as Warriors edge Timberwolves
   [sports headline] 49ers’ Shanahan chides big penalty disparity, three calls on WR: ‘It’s a big deal’
-  [sports headline] 49ers game grades: Don’t hand Brock Purdy, Kyle Shanahan all those awards just yet
