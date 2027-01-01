@@ -1,23 +1,22 @@
 Source used: google_news
-Kept: 72   Blocked: 13
+Kept: 65   Blocked: 12
 
 Kept, by section:
-    72  (unknown)
+    65  (unknown)
 
 Blocked, by reason:
-    13  sports headline
+    12  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Warriors eke out win over Rockets after swapping Draymond Green’s locker for Anthony Davis’s
+  [sports headline] Warriors’ Brandin Podziemski to miss at least six games with strained oblique
+  [sports headline] Stanford sports business expert doesn't see MLB owners getting salary cap
   [sports headline] Getting Anthony Davis also cost Warriors Moses Moody, once a piece of their future
+  [sports headline] Warriors eke out win over Rockets after swapping Draymond Green’s locker for Anthony Davis’
   [sports headline] Ten 49ers earn Pro Bowl nods. At 34, first-timer Jake Brendel reflects on unique journey
   [sports headline] As 49ers’ De’Zhaun Stribling returns to practice, Shanahan tempers expectations
   [sports headline] Could these three 49ers pull off rare trifecta winning major NFL awards?
   [sports headline] As MLB makes claims on unprofitability, politicians threaten baseball’s antitrust exemption
   [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
   [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
-  [sports headline] 49ers game review: Andy Reid sealed a win with a play that was a reminder of past pain
   [sports headline] Draymond Green timeline: Defiant and dramatic, defensive star helped define Warriors dynasty
-  [sports headline] Warriors’ Steve Kerr bashes U.S. strike on Cuba: ‘Why are we continuing to find these wars?’
   [sports headline] 49ers’ defensive line takes hit with injuries to Romello Height, Mykel Williams
-  [sports headline] Draymond Green’s struggles are Warriors’ elephant in the room. Here’s what he’s doing about it
