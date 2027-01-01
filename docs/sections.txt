@@ -1,16 +1,14 @@
 Source used: google_news
-Kept: 66   Blocked: 13
+Kept: 71   Blocked: 13
 
 Kept, by section:
-    66  (unknown)
+    71  (unknown)
 
 Blocked, by reason:
     13  sports headline
 
 Blocked headlines (check for false positives):
-  [sports headline] Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles
   [sports headline] Report: 49ers’ Christian McCaffrey expected to miss Eagles game for kidney issue
-  [sports headline] Warriors’ trade of Draymond Green official, Lacob says team intends to retire his No. 23
   [sports headline] Draymond Green’s triumphant Warriors legacy complicated by controversy
   [sports headline] Warriors’ Brandin Podziemski to miss at least six games with strained oblique
   [sports headline] Stanford sports business expert doesn’t see MLB owners getting salary cap
@@ -20,4 +18,6 @@ Blocked headlines (check for false positives):
   [sports headline] As 49ers’ De’Zhaun Stribling returns to practice, Shanahan tempers expectations
   [sports headline] Could these three 49ers pull off rare trifecta winning major NFL awards?
   [sports headline] As MLB makes claims on unprofitability, politicians threaten baseball’s antitrust exemption
+  [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
+  [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
   [sports headline] Draymond Green timeline: Defiant and dramatic, defensive star helped define Warriors dynasty
