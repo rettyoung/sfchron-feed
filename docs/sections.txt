@@ -1,13 +1,17 @@
 Source used: google_news
-Kept: 68   Blocked: 13
+Kept: 66   Blocked: 16
 
 Kept, by section:
-    68  (unknown)
+    66  (unknown)
 
 Blocked, by reason:
-    13  sports headline
+    16  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] Warriors GM Mike Dunleavy says Kristaps Porzingis ‘left us high and dry’ … and Porzingis responds
+  [sports headline] Warriors introducing Anthony Davis is victory lap for GM Mike Dunleavy
+  [sports headline] Valkyries repeat? 49ers win the Super Bowl? The Chronicle’s sports predictions for 2027
+  [sports headline] 49ers-Eagles roundtable: With NFC’s top seed at stake, what are the Niners’ biggest issues?
   [sports headline] Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles
   [sports headline] Report: 49ers’ Christian McCaffrey expected to miss Eagles game for kidney issue
   [sports headline] Draymond Green’s triumphant Warriors legacy complicated by controversy
@@ -20,4 +24,3 @@ Blocked headlines (check for false positives):
   [sports headline] Could these three 49ers pull off rare trifecta winning major NFL awards?
   [sports headline] As MLB makes claims on unprofitability, politicians threaten baseball’s antitrust exemption
   [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
-  [sports headline] Warriors deal Draymond Green to Wizards in package for Anthony Davis
