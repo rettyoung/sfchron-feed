@@ -1,13 +1,14 @@
 Source used: google_news
-Kept: 67   Blocked: 16
+Kept: 60   Blocked: 18
 
 Kept, by section:
-    67  (unknown)
+    60  (unknown)
 
 Blocked, by reason:
-    16  sports headline
+    18  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] ‘Still numb’: Steph Curry not consulted as Warriors traded Draymond Green
   [sports headline] 49ers’ Christian McCaffrey week to week with kidney issue, out for Eagles
   [sports headline] Warriors GM Mike Dunleavy says Kristaps Porzingis ‘left us high and dry’ … and Porzingis responds
   [sports headline] Warriors introducing Anthony Davis is victory lap for GM Mike Dunleavy
@@ -15,6 +16,7 @@ Blocked headlines (check for false positives):
   [sports headline] 49ers-Eagles roundtable: With NFC’s top seed at stake, what are the Niners’ biggest issues?
   [sports headline] Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles
   [sports headline] Report: 49ers’ Christian McCaffrey expected to miss Eagles game for kidney issue
+  [sports headline] Warriors’ trade of Draymond Green official, Lacob says team intends to retire his No. 23
   [sports headline] Draymond Green’s triumphant Warriors legacy complicated by controversy
   [sports headline] Warriors’ Brandin Podziemski to miss at least six games with strained oblique
   [sports headline] Stanford sports business expert doesn’t see MLB owners getting salary cap
