@@ -1,13 +1,14 @@
 Source used: google_news
-Kept: 66   Blocked: 16
+Kept: 67   Blocked: 16
 
 Kept, by section:
-    66  (unknown)
+    67  (unknown)
 
 Blocked, by reason:
     16  sports headline
 
 Blocked headlines (check for false positives):
+  [sports headline] 49ers’ Christian McCaffrey week to week with kidney issue, out for Eagles
   [sports headline] Warriors GM Mike Dunleavy says Kristaps Porzingis ‘left us high and dry’ … and Porzingis responds
   [sports headline] Warriors introducing Anthony Davis is victory lap for GM Mike Dunleavy
   [sports headline] Valkyries repeat? 49ers win the Super Bowl? The Chronicle’s sports predictions for 2027
@@ -23,4 +24,3 @@ Blocked headlines (check for false positives):
   [sports headline] As 49ers’ De’Zhaun Stribling returns to practice, Shanahan tempers expectations
   [sports headline] Could these three 49ers pull off rare trifecta winning major NFL awards?
   [sports headline] As MLB makes claims on unprofitability, politicians threaten baseball’s antitrust exemption
-  [sports headline] Why trading Draymond Green was stunning yet needed move for win-now Warriors
